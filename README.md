@@ -264,3 +264,4 @@ The Streamlit web app provides a full satellite intelligence platform with:
 ## 📄 License
 
 This project uses the [EuroSAT dataset](https://github.com/phelber/EuroSAT) published under the MIT license. Satellite imagery courtesy of the European Space Agency (ESA) Copernicus Programme.
+## Thank You
